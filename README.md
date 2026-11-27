@@ -2,7 +2,7 @@
 
 **Segurança da Informação · Blue Team / SOC · Análise de Dados**
 
-**Analista e Gestor de Dados em Saúde há 6 anos** na **Vigilância Epidemiológica da Secretaria Municipal de Saúde de São José de Ribamar (MA)** e formando em **Segurança da Informação**, com foco em defesa cibernética (Blue Team / SOC).
+**Analista e Gestor de Dados em Saúde** desde 2022 na **Vigilância Epidemiológica da Secretaria Municipal de Saúde de São José de Ribamar (MA)** e formando em **Segurança da Informação**, com foco em defesa cibernética (Blue Team / SOC).
 
 No dia a dia, trabalho com dados de notificações, indicadores e boletins epidemiológicos, lidando com informações pessoais sensíveis — o que me deu uma visão prática sobre qualidade, integridade e privacidade de dados (LGPD).
 
