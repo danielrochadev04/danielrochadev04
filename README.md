@@ -4,7 +4,7 @@
 
 **Analista e Gestor de Dados em Saúde** desde 2022 na **Vigilância Epidemiológica da Secretaria Municipal de Saúde de São José de Ribamar (MA)** e formando em **Segurança da Informação**, com foco em defesa cibernética (Blue Team / SOC).
 
-No dia a dia, trabalho com dados de notificações do SINAN, indicadores e boletins epidemiológicos, lidando com informações pessoais sensíveis — o que me deu uma visão prática sobre qualidade, integridade e privacidade de dados (LGPD).
+No dia a dia, trabalho com dados de notificações do SINAN, indicadores e boletins epidemiológicos, e **desenvolvo os painéis analíticos usados pela Vigilância** — interativos e 100% offline, sem servidor, internet ou licenças, para que dados pessoais sensíveis nunca saiam do ambiente controlado (LGPD).
 
 Pratico investigação de alertas, análise de logs e resposta a incidentes na plataforma **LetsDefend** e documento meus estudos e laboratórios aqui.
 
@@ -12,29 +12,29 @@ Pratico investigação de alertas, análise de logs e resposta a incidentes na p
 Oportunidade como **Analista de Dados**, **Analista SOC**, **Analista de Segurança da Informação** ou **Analista de Privacidade/LGPD**.
 🌎 **Preferência por vagas 100% remotas.**
 
-## 🚀 Projeto em destaque: Painel de Vigilância Epidemiológica (PVE)
-Sou o **responsável técnico** por um painel web para a Vigilância Epidemiológica de São José de Ribamar, que substitui a tabulação manual semanal por um fluxo automático.
+## 🚀 Em desenvolvimento: Painel de Vigilância Epidemiológica (PVE)
+Projeto de minha autoria, **em fase de aprovação pela gestão** da Secretaria. É a evolução dos painéis offline que já uso na Vigilância para uma plataforma web na rede da prefeitura, substituindo a tabulação manual semanal por um fluxo automático.
 
 - **Pipeline de dados:** exportação automática do SINAN Net (a cada hora) e do SINAN Online (diária), tratamento (decodificação, semana epidemiológica, remoção de duplicidades) e carga no servidor da prefeitura
 - **Mapa de calor** sobre o OpenStreetMap com os 121 bairros e povoados do município, ranking e detalhamento por agravo
 - **Canal endêmico** (2021–2025) com alerta automático quando as notificações passam do esperado
 - **Acompanhamento de investigações** a encerrar dentro do prazo de 60 dias
-- **Segurança e LGPD:** login individual com controle de acesso por perfil, registro de todos os acessos, dados hospedados na rede da prefeitura e versão pública sem dados pessoais
+- **Segurança e LGPD (privacy by design):** login individual com controle de acesso por perfil, registro de todos os acessos, dados hospedados na rede da prefeitura e versão pública sem dados pessoais
 - Responsivo (computador, celular, tema escuro) e feito com ferramentas de código aberto
 
-> Código e dados não são públicos por envolverem informações de saúde. Status: em implantação, com piloto em Arboviroses.
+> Código e dados não são públicos por envolverem informações de saúde.
 
 ## 🛡️ Áreas de interesse
 - Gestão e análise de dados de saúde e indicadores epidemiológicos
+- Desenvolvimento de dashboards e pipelines de dados
 - Monitoramento e triagem de alertas (SOC)
 - Análise de logs e SIEM
 - Resposta a incidentes e análise de phishing
 - Threat Intelligence e enriquecimento de IOCs
 - Privacidade e proteção de dados (LGPD)
-- Tratamento, análise e visualização de dados
 
 ## 🧰 Stack e ferramentas
-`Python` · `SQL` · `Linux` · `Redes (TCP/IP)` · `SIEM` · `MITRE ATT&CK` · `Git` · `SINAN` · `OpenStreetMap`
+`Python` · `SQL` · `HTML` · `Linux` · `Redes (TCP/IP)` · `SIEM` · `MITRE ATT&CK` · `Git` · `SINAN` · `OpenStreetMap`
 
 ## 📚 Formação e certificações
 - 🎓 Graduação em Segurança da Informação — em conclusão
@@ -43,7 +43,8 @@ Sou o **responsável técnico** por um painel web para a Vigilância Epidemioló
 ## 🚧 Projetos
 | Projeto | Descrição | Status |
 |---|---|---|
-| Painel de Vigilância Epidemiológica (PVE) | Pipeline do SINAN + painel com mapa de calor, canal endêmico e controle de acesso (LGPD) | 🔄 Em implantação |
+| Painéis analíticos da Vigilância | Dashboards interativos e offline para indicadores epidemiológicos, sem servidor nem licenças | ✅ Em uso |
+| Painel de Vigilância Epidemiológica (PVE) | Pipeline do SINAN + plataforma web com mapa de calor, canal endêmico e controle de acesso (LGPD) | 🛠️ Em desenvolvimento — aguardando aprovação |
 | LetsDefend Write-ups | Investigações de alertas SOC com timeline, IOCs e mapeamento MITRE ATT&CK | 🔄 Em andamento |
 | Home Lab SIEM | Laboratório com SIEM + Sysmon para simular ataques e criar detecções | 📅 Planejado |
 | IOC Enricher | Script Python que consulta IPs, domínios e hashes em fontes de threat intel | 📅 Planejado |
