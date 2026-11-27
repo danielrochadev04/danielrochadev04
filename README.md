@@ -2,15 +2,18 @@
 
 **Segurança da Informação · Blue Team / SOC · Análise de Dados**
 
-Formando em **Segurança da Informação**, com foco em defesa cibernética (Blue Team / SOC) e análise de dados.
-Atuo na área de **dados da Secretaria Municipal de Saúde de São José de Ribamar (MA)**, lidando no dia a dia com informações sensíveis de saúde — o que me deu uma visão prática sobre integridade, qualidade e privacidade de dados (LGPD).
+**Analista e Gestor de Dados em Saúde há 6 anos** na **Vigilância Epidemiológica da Secretaria Municipal de Saúde de São José de Ribamar (MA)** e formando em **Segurança da Informação**, com foco em defesa cibernética (Blue Team / SOC).
+
+No dia a dia, trabalho com dados de notificações, indicadores e boletins epidemiológicos, lidando com informações pessoais sensíveis — o que me deu uma visão prática sobre qualidade, integridade e privacidade de dados (LGPD).
 
 Pratico investigação de alertas, análise de logs e resposta a incidentes na plataforma **LetsDefend** e documento meus estudos e laboratórios aqui.
 
 ## 🎯 Objetivo
-Primeira oportunidade como **Analista SOC N1**, **Analista de Segurança da Informação Jr.**, **Analista de Dados Jr.** ou **Estágio/Trainee** em Segurança ou Dados.
+Oportunidade como **Analista de Dados**, **Analista SOC**, **Analista de Segurança da Informação** ou **Analista de Privacidade/LGPD**.
+🌎 **Preferência por vagas 100% remotas.**
 
 ## 🛡️ Áreas de interesse
+- Gestão e análise de dados de saúde e indicadores epidemiológicos
 - Monitoramento e triagem de alertas (SOC)
 - Análise de logs e SIEM
 - Resposta a incidentes e análise de phishing
@@ -35,4 +38,5 @@ Primeira oportunidade como **Analista SOC N1**, **Analista de Segurança da Info
 
 ## 📫 Contato
 - ✉️ danielrochadev04@gmail.com
-- 📍 São José de Ribamar, MA — Brasil (aberto a vagas remotas)
+- 💼 [linkedin.com/in/danielrochasec](https://www.linkedin.com/in/danielrochasec)
+- 📍 São José de Ribamar, MA — Brasil (preferência por remoto)
