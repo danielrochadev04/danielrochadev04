@@ -4,13 +4,25 @@
 
 **Analista e Gestor de Dados em Saúde** desde 2022 na **Vigilância Epidemiológica da Secretaria Municipal de Saúde de São José de Ribamar (MA)** e formando em **Segurança da Informação**, com foco em defesa cibernética (Blue Team / SOC).
 
-No dia a dia, trabalho com dados de notificações, indicadores e boletins epidemiológicos, lidando com informações pessoais sensíveis — o que me deu uma visão prática sobre qualidade, integridade e privacidade de dados (LGPD).
+No dia a dia, trabalho com dados de notificações do SINAN, indicadores e boletins epidemiológicos, lidando com informações pessoais sensíveis — o que me deu uma visão prática sobre qualidade, integridade e privacidade de dados (LGPD).
 
 Pratico investigação de alertas, análise de logs e resposta a incidentes na plataforma **LetsDefend** e documento meus estudos e laboratórios aqui.
 
 ## 🎯 Objetivo
 Oportunidade como **Analista de Dados**, **Analista SOC**, **Analista de Segurança da Informação** ou **Analista de Privacidade/LGPD**.
 🌎 **Preferência por vagas 100% remotas.**
+
+## 🚀 Projeto em destaque: Painel de Vigilância Epidemiológica (PVE)
+Sou o **responsável técnico** por um painel web para a Vigilância Epidemiológica de São José de Ribamar, que substitui a tabulação manual semanal por um fluxo automático.
+
+- **Pipeline de dados:** exportação automática do SINAN Net (a cada hora) e do SINAN Online (diária), tratamento (decodificação, semana epidemiológica, remoção de duplicidades) e carga no servidor da prefeitura
+- **Mapa de calor** sobre o OpenStreetMap com os 121 bairros e povoados do município, ranking e detalhamento por agravo
+- **Canal endêmico** (2021–2025) com alerta automático quando as notificações passam do esperado
+- **Acompanhamento de investigações** a encerrar dentro do prazo de 60 dias
+- **Segurança e LGPD:** login individual com controle de acesso por perfil, registro de todos os acessos, dados hospedados na rede da prefeitura e versão pública sem dados pessoais
+- Responsivo (computador, celular, tema escuro) e feito com ferramentas de código aberto
+
+> Código e dados não são públicos por envolverem informações de saúde. Status: em implantação, com piloto em Arboviroses.
 
 ## 🛡️ Áreas de interesse
 - Gestão e análise de dados de saúde e indicadores epidemiológicos
@@ -22,7 +34,7 @@ Oportunidade como **Analista de Dados**, **Analista SOC**, **Analista de Seguran
 - Tratamento, análise e visualização de dados
 
 ## 🧰 Stack e ferramentas
-`Python` · `SQL` · `Linux` · `Redes (TCP/IP)` · `SIEM` · `MITRE ATT&CK` · `Git`
+`Python` · `SQL` · `Linux` · `Redes (TCP/IP)` · `SIEM` · `MITRE ATT&CK` · `Git` · `SINAN` · `OpenStreetMap`
 
 ## 📚 Formação e certificações
 - 🎓 Graduação em Segurança da Informação — em conclusão
@@ -31,6 +43,7 @@ Oportunidade como **Analista de Dados**, **Analista SOC**, **Analista de Seguran
 ## 🚧 Projetos
 | Projeto | Descrição | Status |
 |---|---|---|
+| Painel de Vigilância Epidemiológica (PVE) | Pipeline do SINAN + painel com mapa de calor, canal endêmico e controle de acesso (LGPD) | 🔄 Em implantação |
 | LetsDefend Write-ups | Investigações de alertas SOC com timeline, IOCs e mapeamento MITRE ATT&CK | 🔄 Em andamento |
 | Home Lab SIEM | Laboratório com SIEM + Sysmon para simular ataques e criar detecções | 📅 Planejado |
 | IOC Enricher | Script Python que consulta IPs, domínios e hashes em fontes de threat intel | 📅 Planejado |
