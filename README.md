@@ -37,8 +37,9 @@ Projeto de minha autoria, **em fase de aprovação pela gestão** da Secretaria.
 `Python` · `SQL` · `HTML` · `Linux` · `Redes (TCP/IP)` · `SIEM` · `MITRE ATT&CK` · `Git` · `SINAN` · `OpenStreetMap`
 
 ## 📚 Formação e certificações
-- 🎓 Graduação em Segurança da Informação — em conclusão
-- 🔐 LetsDefend — trilha SOC Analyst (em andamento)
+- 🎓 **Tecnólogo em Segurança da Informação** — Anhanguera, Unidade Turu, São Luís (MA) — em conclusão
+- 🔐 **Phishing Email Analysis** — LetsDefend (2026)
+- 🔐 **How to Investigate a SIEM Alert** — LetsDefend (2026)
 
 ## 🚧 Projetos
 | Projeto | Descrição | Status |
